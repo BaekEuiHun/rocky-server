@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8" />
+    <title>Rocky 서버 구축 도구 (10단계)</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="style.css" rel="stylesheet" />
+</head>
+<body>
+<header class="topbar">
+    <h1>Rocky 서버 구축 도구</h1>
+    <p class="sub">설정 주도형 · 고객별 타깃 선택 · 10단계 구축</p>
+</header>
+
+<main class="container">
+    <section class="card">
+        <h2>대상 서버 선택</h2>
+        <div class="row">
+            <label for="targetId" class="lbl">타깃 ID</label>
+            <input id="targetId" type="text" placeholder="예: taaa, custA, custB" class="input" />
+            <button id="btn-ping" class="btn ghost" title="간단 연결 시험">핑(ping)</button>
+        </div>
+        <small class="help">* <code>targets.yml</code>의 <code>id</code> 값을 입력하세요.</small>
+    </section>
+
+    <section id="steps" class="steps"></section>
+
+    <section class="card">
+        <div class="log-header">
+            <h2>실행 로그</h2>
+            <div class="log-actions">
+                <button id="clear-log" class="btn ghost">로그 지우기</button>
+            </div>
+        </div>
+        <div id="log" class="log"></div>
+    </section>
+</main>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="app.js" defer></script>
+</body>
+</html>
